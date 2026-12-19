@@ -1,5 +1,7 @@
 # Routing Notes
 
+Notes for turn-constrained routing experiments (e.g. Jakarta → Banyuwangi tanpa belok kiri). For TSP and other optimization experiments, see [`tsp.md`](tsp.md).
+
 ## Turn classification
 
 Work with compass headings: `0° = north`, `90° = east`, `180° = south`, `270° = west`.

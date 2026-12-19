@@ -13,7 +13,7 @@ npm run dev
 
 ## Inputs from routing
 
-- `public/routes/<episode>.geojson` — route line + stats
-- `public/routes/<episode>.stats.json` — distance, turn counts, duration
+- `public/routes/<episode>.geojson` — route line, tour, or route tree + stats
+- `public/routes/<episode>.stats.json` — distance, turn counts, algorithm comparison, duration
 
 See [`../docs/visualization.md`](../docs/visualization.md) for scene and overlay notes.

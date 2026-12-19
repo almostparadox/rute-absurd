@@ -1,54 +1,61 @@
-# Belok Kiri
+# Rute Absurd
 
-> Routing experiments for absurd Indonesian maps & short-form video.
+> Map optimization & routing-puzzle visualizations from Indonesia, built for short-form video.
 
-**Belok Kiri** is a code + content lab for map-based short videos (TikTok / Reels / YouTube Shorts) built on OpenStreetMap and open routing tools.
+**Rute Absurd** is a code + content lab that turns routing and optimization problems into absurd, satisfying maps: TSP routes to every warteg in Jakarta, crossing Java without turning left, shortest-path trees, and other "why is this route like that?" experiments.
 
-## Episode ideas
+## Content pillars
 
-1. **Jakarta → Banyuwangi, tanpa belok kiri** — can you cross Java without making a single left turn?
-2. **Jalur terpendek ke setiap warteg di Jakarta** — one starting point, every warteg, visualized.
-3. **3 kali belok kiri = belok kanan** — why the "no left turn" challenge explodes into loops.
-4. **Kenapa UPS jarang belok kiri?** — Indonesian explainer of the right-turn-only routing trick.
+- **TSP / optimization** — e.g. *visit every warteg in Jakarta*: nearest-neighbor → 2-opt → optimal, with distance counters and route comparisons.
+- **Turn-constrained routing** — e.g. *Jakarta → Banyuwangi tanpa belok kiri*, only-left vs no-left.
+- **Shortest-path trees / isochrones** — e.g. *shortest path from one point to every warteg* (fan-out tree, not TSP).
+- **Routing explainers** — UPS right-turn routing, "3 lefts = 1 right", road-network quirks.
 
-More detail in [`docs/content-plan.md`](docs/content-plan.md).
+Details and hooks in [`docs/content-plan.md`](docs/content-plan.md).
 
 ## Status
 
-Scaffold / research phase.
+Scaffold / research phase. Everything runs on the Python standard library so far.
 
 | Path | What's inside |
 | --- | --- |
-| `docs/` | Content plan, routing rules, visualization stack |
-| `routing/` | Turn classification helpers + runnable synthetic-grid demo (stdlib only) |
+| `docs/` | Content plan, TSP notes, routing rules, visualization stack |
+| `routing/` | Turn classification + synthetic grid demo + TSP demo (nearest neighbor + 2-opt) |
 | `video/` | Notes for the Remotion + MapLibre render pipeline (to be built) |
 
-## Quickstart (synthetic grid demo)
+## Quickstart
 
-No dependencies needed — just Python 3.10+.
+### TSP demo — synthetic wartegs in Jakarta
+
+```bash
+cd routing
+python tsp_demo.py --n 40 --seed 42
+python tsp_demo.py --n 80 --seed 7 --out out/tour.geojson
+```
+
+Prints nearest-neighbor vs 2-opt tour length and writes a GeoJSON with the warteg points and optimized tour.
+
+### Turn-constrained routing demo — synthetic grid
 
 ```bash
 cd routing
 python grid_demo.py --mode only_left
 python grid_demo.py --mode no_left
-```
-
-`only_left` forces the classic "three rights make a left / three lefts make a right" style detour; `no_left` takes the direct turn. The demo writes a GeoJSON route you can inspect and feed to `count_turns.py`:
-
-```bash
 python grid_demo.py --mode only_left --out out/demo.geojson
 python count_turns.py out/demo.geojson
 ```
 
+`only_left` forces the "three lefts make a right" style detour; `no_left` takes the direct turn.
+
 ## Roadmap
 
-- [ ] Define turn rules (U-turn, forks, toll exits, Indonesia left-hand traffic)
-- [ ] Build Java OSM edge-based graph (Jakarta → Banyuwangi)
-- [ ] Compute first real "tanpa belok kiri" route + stats
-- [ ] Collect warteg POI dataset for Jakarta
-- [ ] Shortest-path tree / TSP heuristic for warteg episode
+- [ ] Curate real warteg POI dataset for Jakarta (OSM / Foursquare OS Places / manual)
+- [ ] Road-distance matrix via OSRM/Valhalla + TSP on real wartegs
+- [ ] Compare nearest neighbor, 2-opt, OR-Tools, LKH; render the improvement as a video
+- [ ] Build Java OSM edge-based graph for Jakarta → Banyuwangi "tanpa belok kiri"
+- [ ] Shortest-path tree visualization for warteg fan-out
 - [ ] Remotion + MapLibre vertical video render
-- [ ] Publish episode 1
+- [ ] Publish first episode
 
 ## Data & attribution
 
