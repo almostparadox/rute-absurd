@@ -1,5 +1,7 @@
 # Visual Hooks & Short-Form Visual System
 
+> Canonical look/color/type tokens live in [`design-guideline.md`](design-guideline.md) and [`../video/design-tokens.json`](../video/design-tokens.json). This file covers storytelling and beats.
+
 Goal: maps that stop the scroll and stay readable on a phone. The route is the story; everything else is support.
 
 ## Format

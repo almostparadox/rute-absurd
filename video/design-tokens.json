@@ -1,0 +1,57 @@
+{
+  "canvas": { "width": 1080, "height": 1920, "fps": 30 },
+  "safe_areas": { "top": 180, "bottom": 320, "right": 120 },
+  "colors": {
+    "bg": "#0A0E18",
+    "roads": "#2A3345",
+    "water": "#0D1B2A",
+    "explored": "#2F7DFF",
+    "route": "#FFD400",
+    "route_core": "#FFFFFF",
+    "start": "#2BE36B",
+    "end": "#FF3B30",
+    "alert": "#E53935",
+    "accent_purple": "#A45CFF",
+    "text": "#FFFFFF",
+    "text_secondary": "#9AA7BD",
+    "satellite_overlay": "#FF7A1A",
+    "bright_blue": "#1E4FA8",
+    "cream": "#FFF4D6",
+    "positive": "#2BE36B"
+  },
+  "fonts": {
+    "hook": ["Anton", "Bebas Neue"],
+    "body": ["Montserrat", "Inter"],
+    "mono": ["JetBrains Mono"]
+  },
+  "sizes": {
+    "hook_px": [96, 130],
+    "caption_px": [44, 64],
+    "metric_px": [40, 60],
+    "pill_px": [28, 36],
+    "attribution_px": [22, 26]
+  },
+  "lines": {
+    "route_glow_px": [26, 34],
+    "route_accent_px": [12, 16],
+    "route_core_px": [5, 7],
+    "path_accent_px": [14, 18],
+    "path_core_px": [5, 6],
+    "region_outline_px": [3, 4],
+    "pin_radius_px": [28, 36],
+    "vehicle_radius_px": [18, 24]
+  },
+  "timing_ms": {
+    "hook_visible_by": 500,
+    "cut_avg": [1500, 2500],
+    "max_static": 2000,
+    "counter_spring": [300, 500],
+    "camera_ease": [300, 500]
+  },
+  "rules": {
+    "max_accent_colors": 3,
+    "max_active_text_blocks": 3,
+    "max_hook_words": 6,
+    "route_core_required": true
+  }
+}

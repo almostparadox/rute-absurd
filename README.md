@@ -17,7 +17,8 @@ Details and hooks in [`docs/content-plan.md`](docs/content-plan.md).
 
 **The operator only supplies the idea.** Drop a brief in [`ideas/`](ideas/) using [`ideas/_template.md`](ideas/_template.md); the pipeline handles routing, stats, script, **Indonesian AI voice-over** (no self-recording), visuals, and render. See [`docs/pipeline.md`](docs/pipeline.md).
 
-- Visual system & hooks: [`docs/visual-hooks.md`](docs/visual-hooks.md)
+- Evidence-based design guideline: [`docs/design-guideline.md`](docs/design-guideline.md) (research snapshot of top-viewed map/algorithm Shorts)
+- Storytelling & hooks: [`docs/visual-hooks.md`](docs/visual-hooks.md)
 - Indonesian dubbing / TTS: [`docs/voiceover.md`](docs/voiceover.md)
 
 ## Status
@@ -29,7 +30,7 @@ Scaffold / research phase. Everything runs on the Python standard library so far
 | `ideas/` | Idea backlog + brief template (operator fills this) |
 | `docs/` | Content plan, TSP notes, routing rules, visual hooks, Indonesian voice-over, pipeline, visualization stack |
 | `routing/` | Turn classification + synthetic grid demo + TSP demo (nearest neighbor + 2-opt) |
-| `video/` | Notes for the Remotion + MapLibre + TTS render pipeline (to be built) |
+| `video/` | Notes + `design-tokens.json` for the Remotion + MapLibre + TTS render pipeline (to be built) |
 
 ## Quickstart
 
