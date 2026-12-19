@@ -15,5 +15,9 @@ npm run dev
 
 - `public/routes/<episode>.geojson` — route line, tour, or route tree + stats
 - `public/routes/<episode>.stats.json` — distance, turn counts, algorithm comparison, duration
+- `scripts/<episode>.json` — per-sentence Indonesian script
+- `public/audio/<episode>/*.wav` — AI-generated narration (no self-recording)
 
-See [`../docs/visualization.md`](../docs/visualization.md) for scene and overlay notes.
+Narration uses TTS — start with Azure `id-ID-ArdiNeural` or ElevenLabs. See [`../docs/voiceover.md`](../docs/voiceover.md).
+
+See [`../docs/visualization.md`](../docs/visualization.md) and [`../docs/visual-hooks.md`](../docs/visual-hooks.md) for scene and overlay notes.

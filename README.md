@@ -13,15 +13,23 @@
 
 Details and hooks in [`docs/content-plan.md`](docs/content-plan.md).
 
+## Idea-first workflow
+
+**The operator only supplies the idea.** Drop a brief in [`ideas/`](ideas/) using [`ideas/_template.md`](ideas/_template.md); the pipeline handles routing, stats, script, **Indonesian AI voice-over** (no self-recording), visuals, and render. See [`docs/pipeline.md`](docs/pipeline.md).
+
+- Visual system & hooks: [`docs/visual-hooks.md`](docs/visual-hooks.md)
+- Indonesian dubbing / TTS: [`docs/voiceover.md`](docs/voiceover.md)
+
 ## Status
 
 Scaffold / research phase. Everything runs on the Python standard library so far.
 
 | Path | What's inside |
 | --- | --- |
-| `docs/` | Content plan, TSP notes, routing rules, visualization stack |
+| `ideas/` | Idea backlog + brief template (operator fills this) |
+| `docs/` | Content plan, TSP notes, routing rules, visual hooks, Indonesian voice-over, pipeline, visualization stack |
 | `routing/` | Turn classification + synthetic grid demo + TSP demo (nearest neighbor + 2-opt) |
-| `video/` | Notes for the Remotion + MapLibre render pipeline (to be built) |
+| `video/` | Notes for the Remotion + MapLibre + TTS render pipeline (to be built) |
 
 ## Quickstart
 
@@ -55,6 +63,7 @@ python count_turns.py out/demo.geojson
 - [ ] Build Java OSM edge-based graph for Jakarta → Banyuwangi "tanpa belok kiri"
 - [ ] Shortest-path tree visualization for warteg fan-out
 - [ ] Remotion + MapLibre vertical video render
+- [ ] Indonesian TTS integration (Azure `id-ID-ArdiNeural` / ElevenLabs) + caption generator
 - [ ] Publish first episode
 
 ## Data & attribution
